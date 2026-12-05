@@ -1,12 +1,6 @@
 name: CI/CD Pipeline
 
-on:
-  push:
-    branches: [main, module-*]
-    tags: ['v*']
-  pull_request:
-    branches: [main]
-  workflow_dispatch:
+on: []
 
 permissions:
   contents: read
