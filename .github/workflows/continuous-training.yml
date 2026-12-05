@@ -1,9 +1,6 @@
 name: Continuous Training Pipeline
 
-on:
-  # Trigger 1: Scheduled weekly retraining (Every Sunday at 02:00 UTC)
-  schedule:
-    - cron: '0 2 * * 0'
+on: []
 
   # Trigger 2: Manual trigger with configurable parameters
   workflow_dispatch:
